@@ -1,7 +1,6 @@
 <div align="center">
 
-# XYZ
-
+# 不会取名
 **16 岁 · 湖南永州 · 自学中**
 
 Vibe Coding ｜ AI ｜ Python · HTML · go · js · ts
