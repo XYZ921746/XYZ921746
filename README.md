@@ -20,7 +20,7 @@ Vibe Coding ｜ AI ｜ Python · HTML · go · js · ts
 ### 项目
 
 - **[ElainaChat-mod](https://github.com/XYZ921746/ElainaChat-mod)** — 基于 ElainaChat 的修改版。
-- **[biu](https://github.com/xRetia/biu)** — 基于 原版biu进行的深度修改优化
+- **[biumusic](https://github.com/xRetia/biu)** — 基于 原版biu进行的深度修改优化
 
 ---
 
